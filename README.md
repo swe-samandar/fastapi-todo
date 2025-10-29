@@ -5,7 +5,7 @@ This is a simple **Todo application** built using **FastAPI** and **SQLAlchemy**
 ## Project Structure
 
 ```
-TODO_APP/
+fastapi-todo/
 ├── alembic/               # Database migrations
 ├── database/
 │   ├── config.py          # Database connection configuration
@@ -29,8 +29,8 @@ TODO_APP/
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd TODO_APP
+git clone git@github.com:swe-samandar/fastapi-todo.git  # with ssh
+cd fastapi-todo
 ```
 
 2. Create a virtual environment and activate it:
